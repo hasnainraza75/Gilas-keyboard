@@ -1,0 +1,6 @@
+{
+  "name": "Glass Keyboard",
+  "description": "Premium Android Liquid Glass Keyboard with Urdu & English support, translation, clipboard, and advanced customization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
